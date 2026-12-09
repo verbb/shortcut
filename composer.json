@@ -43,5 +43,8 @@
         "handle": "shortcut",
         "changelogUrl": "https://raw.githubusercontent.com/verbb/shortcut/craft-5/CHANGELOG.md",
         "class": "verbb\\shortcut\\Shortcut"
+    },
+    "config": {
+        "sort-packages": true
     }
 }
