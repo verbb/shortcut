@@ -30,7 +30,7 @@
 
     {{ forms.textField({
         label: 'Custom Domain' | t('shortcut'),
-        instructions: 'Whether to use a custom domain name for links.' | t('shortcut'),
+        instructions: 'Enter the custom domain to use for links, including `https://`. Leave blank to use the site’s own domain.' | t('shortcut'),
         name: 'customDomain',
         value: settings.customDomain,
         errors: settings.getErrors('customDomain'),
