@@ -25,3 +25,17 @@ You can also shorten a fixed URL. This is useful for a destination outside Craft
 ```
 
 Replace the example URL with your destination. Use the element form for Craft content when you want the shortcut associated with the element, and the URL form when you have a standalone destination.
+
+## Show How Often a Link Is Used
+
+Shortcut counts each time someone follows a local link. Use `hits` to show the total, such as beside the link on an internal report:
+
+```twig
+{% set shortcut = craft.shortcut.get({ element: entry }) %}
+
+{% if shortcut %}
+    <p>{{ shortcut.getUrl() }} has been followed {{ shortcut.hits }} times.</p>
+{% endif %}
+```
+
+Links created by an external provider go straight from that provider to the destination, so Shortcut can't count them and `hits` stays at `0`.

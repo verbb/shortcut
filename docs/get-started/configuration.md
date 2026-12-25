@@ -29,7 +29,7 @@ Set the URL segment for links. e.g. `my-site.test/s/xxxxx`.
 
 **Type:** `bool` · **Default:** `false`
 
-Whether to hide the URL segment for links. e.g. `my-site.test/xxxxx`.
+Whether to hide the URL segment for links. e.g. `my-site.test/xxxxx`. Shortcut only looks for these links when nothing else on your site matches the URL, so your existing pages keep working.
 :::
 
 ::: reference
@@ -37,7 +37,9 @@ Whether to hide the URL segment for links. e.g. `my-site.test/xxxxx`.
 
 **Type:** `string` · **Default:** `''`
 
-Whether to use a custom domain name for links.
+The base URL to use for links instead of your site's URL. Include the scheme, such as `https://cool.domain`, because Shortcut adds the link's code to this value as it is. Links on a custom domain never include the URL segment, e.g. `https://cool.domain/xxxxx`.
+
+Point the domain at the same Craft install, so that Shortcut receives the request and can redirect it. This setting applies to links created with the `local` provider.
 :::
 
 ::: reference
