@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 5.0.12 - 2026-12-28
 
 ### Fixed
 - Fixed the instructions for the **Custom Domain** setting, which now say to enter the domain with `https://`.
